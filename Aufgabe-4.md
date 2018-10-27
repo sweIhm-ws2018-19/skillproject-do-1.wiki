@@ -1,1 +1,1 @@
-![](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1V9-Jmn0awpviB68wi-Wh_c0jXL_-0gvm)
+![](![aufgabe 4](https://user-images.githubusercontent.com/43847362/47605529-68f4b680-da10-11e8-8b5d-70819e9b7ae6.png))
