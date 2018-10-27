@@ -1,0 +1,1 @@
+<img width="239" alt="aufgabe 1" src="https://user-images.githubusercontent.com/43847362/47609108-3fa04e80-da41-11e8-8381-a70dffe45f1e.PNG">
