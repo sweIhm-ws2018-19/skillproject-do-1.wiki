@@ -3,4 +3,4 @@ Zeichnen Sie zu diesem Sequenzdiagramm ein passendes Klassendiagramm. Tragen Sie
 
 # Lösung:
 
-![aufgabe7](https://user-images.githubusercontent.com/44065527/47616012-4cf82000-dab7-11e8-803e-8c57d1b99092.png)
+![aufgabe7 1](https://user-images.githubusercontent.com/44065527/47854023-eb9abe80-dde0-11e8-9abb-4d12b51c4704.png)
