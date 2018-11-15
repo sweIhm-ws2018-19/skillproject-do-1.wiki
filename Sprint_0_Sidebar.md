@@ -1,5 +1,8 @@
-Anwendungsfalldiagramm:
+Use case diagram:
 ![use case diagram](https://user-images.githubusercontent.com/43847362/48571258-7cac8200-e917-11e8-8e5c-ca69490243d6.png)
+
+Class diagram:
+![fachklassenmodell](https://user-images.githubusercontent.com/43847362/48551260-178c6880-e8e6-11e8-994a-681110cefb94.PNG)
 
 GetStoryLine:
 https://app.invocable.com/shared/projects/5536f228c6acebf56dc8fbe8c04451fc660e8868
