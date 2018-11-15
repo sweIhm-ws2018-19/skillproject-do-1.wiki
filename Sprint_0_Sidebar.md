@@ -1,5 +1,5 @@
 Anwendungsfalldiagramm:
-![use-case](https://user-images.githubusercontent.com/44065527/48570725-51b93280-e905-11e8-845b-41814760173e.png)
+![use case diagram](https://user-images.githubusercontent.com/43847362/48571258-7cac8200-e917-11e8-8e5c-ca69490243d6.png)
 
 GetStoryLine:
 https://app.invocable.com/shared/projects/5536f228c6acebf56dc8fbe8c04451fc660e8868
