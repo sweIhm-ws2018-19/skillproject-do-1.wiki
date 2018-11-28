@@ -6,7 +6,7 @@ Updates along the way:
 * sonarqube is included.
 * Launch request works!
 * Alexa understands what wants to be added to to-do list.
-* -Alexa responds with correct response when user wants to add to-dos
+* Alexa responds with correct response when user wants to add to-dos
 
 Troubles along the way:
 * Access/connecting to the database has become a larger problem than we expected. 
