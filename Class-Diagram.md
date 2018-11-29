@@ -1,0 +1,1 @@
+![fachklassenmodell](https://user-images.githubusercontent.com/43847362/48551260-178c6880-e8e6-11e8-994a-681110cefb94.PNG)
