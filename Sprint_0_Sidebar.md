@@ -1,6 +1,7 @@
 **Sprint 0:**
 
 [Use Case Diagram](https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki/Use-Case-Diagram)
+
 [Class Diagram](https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki/Class-Diagram)
 
 GetStoryLine:
