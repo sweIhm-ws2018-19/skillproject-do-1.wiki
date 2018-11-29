@@ -1,3 +1,8 @@
+Diagram for the user-story:
+* Alexa sagt aktuelles Datum, wenn skill geöffnet ist
+
+![launch](https://user-images.githubusercontent.com/43847362/49249957-ad6bdb80-f42e-11e8-9f03-1243b6538f32.PNG)
+
 Diagram for the user-stories:
 * To-Dos zur Liste hinzufügen
 * Store to-dos in database
