@@ -11,3 +11,7 @@ Updates along the way:
 Troubles along the way:
 * Access/connecting to the database has become a larger problem than we expected. 
 Without database we are unable to save what was added to the to-do list after the session is over.
+
+Idea for databank solution:
+* Look at Lieblingsfarbe code since this is already set up to connect to a database. 
+* See if we are missing any settings in aws console
