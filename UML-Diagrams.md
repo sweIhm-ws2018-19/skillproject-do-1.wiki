@@ -12,7 +12,7 @@ Diagram for the user-stories:
 ![add to-do](https://user-images.githubusercontent.com/43847362/49249547-83fe8000-f42d-11e8-9cd9-0262623356cf.PNG)
 
 Diagram for the user-story:
-Liste der aktuellen to-dos abfragen
+* Liste der aktuellen to-dos abfragen
 
 ![get to-dos](https://user-images.githubusercontent.com/43847362/49250164-3be05d00-f42f-11e8-9df1-c186cae48194.PNG)
 
