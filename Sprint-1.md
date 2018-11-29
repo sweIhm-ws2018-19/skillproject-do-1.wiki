@@ -2,6 +2,10 @@
 
 Our first goal for sprint 1 is to complete the continuous integration process and set up the front and back end in order to get our skill up and running. This is an obvious goal, but still necessary to point out. As for our skill, we want to create the basic structure of the calendar function, which is creating and adding to a To-Do list. After the list is created, Alexa should be able to play back each thing that was put on our To-Do list. This list should be kept in a databank in order to be saved and not deleted once the session is over. Of course with all this, we hope to gain more understanding of the alexa developer console, aws, and developing code to further build our skill. 
 
+**User Story Summary (Goal):**
+
+The user is able to open the skill and the skill will welcome the user and tell the user the current date. The user can tell the skill to add a To-Do to a certain list that corresponds to a day of the week that they want to add it to. The user can then ask what To-Dos they have on a certain day of the week.
+
 **Updates along the way:**
 * Travis-ci file is added to the repository 
 * sonarqube is included
@@ -17,3 +21,5 @@ Without database we are unable to save what was added to the to-do list after th
 **Idea for databank connection solution:**
 * Look at Lieblingsfarbe code since this is already set up to connect to a database. 
 * See if we are missing any settings in aws console->connection seems to work correctly, no longer get error "cannot create table"
+
+**User Story Summary (Actual):**
