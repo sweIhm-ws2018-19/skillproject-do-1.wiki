@@ -23,3 +23,10 @@ Without database we are unable to save what was added to the to-do list after th
 * See if we are missing any settings in aws console->connection seems to work correctly, no longer get error "cannot create table"
 
 **User Story Summary (Actual):**
+
+The user opens the skill using the invocation command "Alexa calendar companion". They are greated with our welcome message: "Hallo. Ich bin dein persönlicher Calendar Companion. Mit mir kannst du deinen persönlichen Kalender erstellen und managen. Möchtest du ein ToDo, oder einen Termin hinzufügen?". The user says that they want to add a To-Do: "füge einkaufen am Dienstag ein" for example, but unfortunately the skill has a problem trying to the fulfill the request and closes.
+
+**Current State:**
+
+The skill understands the user when they say the command of adding something to a specific To-Do List. We see this when we test the skill through the developer console. The skill goes to the "AddToDoOnWeekDayHandler" when the trigger command "füge einkaufen am Montag ein" is called. The problem lies when trying to add the To-Do to the database. We get this error when testing the json input from the developer console: "Caused by: com.amazonaws.services.dynamodbv2.model.AmazonDynamoDBException: The provided key element does not match the schema (Service: AmazonDynamoDBv2; Status Code: 400; Error Code: ValidationException; Request ID: CO4UD5K46CJPRB0D4DFIAHFC67VV4KQNSO5AEMVJF66Q9ASUAAJG)".
+We are still looking into how to insert a To-Do with a "Weekday" key. This will be our first priority for Sprint 2.
