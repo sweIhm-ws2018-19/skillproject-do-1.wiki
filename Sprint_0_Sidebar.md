@@ -4,6 +4,8 @@
 
 [Class Diagram](https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki/Class-Diagram)
 
+[GetStoryLine](https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki/GetStoryLine_Sprint0)
+
 GetStoryLine:
 https://app.invocable.com/shared/projects/5536f228c6acebf56dc8fbe8c04451fc660e8868
 
