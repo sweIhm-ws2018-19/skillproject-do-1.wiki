@@ -14,6 +14,3 @@
 
 [Goals and Experience](https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki/Sprint-1)
 
-
-[home](https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki)
-
