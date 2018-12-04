@@ -15,3 +15,5 @@
 [Goals and Experience](https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki/Sprint-1)
 
 [UML Diagrams](https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki/UML-Diagrams)
+
+**Sprint 2:**
