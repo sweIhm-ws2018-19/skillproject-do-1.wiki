@@ -1,1 +1,4 @@
-Goals:
+Goals: 
+Our main goal for Sprint 2 is to get the main feature of our skill to work, which is to save To-Dos in a list for each day of the week. With this we need a better understanding of the database. Our mistake from the last Sprint was that we underestimated the difficulty of connecting the database to our code. We tried saving too many keys/columns into the database and what we have learned is that the Dynamo Database is not a typical database, but more of a map with one key and one value. In order to store each To-Do in its correct day of the week, we believe we need a separate table for each day of the week (7) and when the user says the day, then the To-Do would be stored in the correct table. Then when the user wants to hear their To-Dos for a specific day, the whole table for that day would be called and read out. 
+
+Another goal is to have good test coverage in Sonarqube using Mockito to test the handlers.
