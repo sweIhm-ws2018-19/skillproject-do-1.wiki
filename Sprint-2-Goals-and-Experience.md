@@ -13,4 +13,6 @@ Ideas for Goals:
 3.For goal 3, we are initially thinking that we will use a calendar API to connect to our skill. We have to see if we have this capability and the rights, since we had trouble sending a GET request to get the date to be said in the last Sprint. An initial search shows that Google has a calendar API, but we have to see if it is similiar to the Google Maps API where you have to put in credit card information in order to use it. If this is the case, then we will look into other services.
 If the calendar API becomes too difficult or is not possible with our rights, then we will expand the To-Do skill by being able to delete To-Dos and editing them.
 
+**Extras:**
+Compare where we stand with other projects https://sonarcloud.io/organizations/sweihmws2018-19/projects
 
