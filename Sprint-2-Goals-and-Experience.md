@@ -16,3 +16,7 @@ If the calendar API becomes too difficult or is not possible with our rights, th
 **Extras:**
 Compare where we stand with other projects https://sonarcloud.io/organizations/sweihmws2018-19/projects
 
+**Updates along the way:**
+
+Adding To-Dos to database works
+
