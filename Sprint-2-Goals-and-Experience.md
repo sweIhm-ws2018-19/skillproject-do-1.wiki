@@ -18,5 +18,5 @@ Compare where we stand with other projects https://sonarcloud.io/organizations/s
 
 **Updates along the way:**
 
-Adding To-Dos to database works
+* Adding To-Dos to database works
 
