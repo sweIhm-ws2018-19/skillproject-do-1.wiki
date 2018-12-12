@@ -19,6 +19,7 @@ Compare where we stand with other projects https://sonarcloud.io/organizations/s
 **Updates along the way:**
 
 * Created a new table in the database that allowed us to have a sort key in order to connect a To-Do with a weekday
+<img width="301" alt="sprint2 tablepic" src="https://user-images.githubusercontent.com/43847296/49865749-0e6bba00-fe06-11e8-9e3d-f5c533fb2672.PNG">
 
 * Adding To-Dos to database works
 
