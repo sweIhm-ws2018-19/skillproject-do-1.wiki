@@ -11,7 +11,7 @@ Diagram for the user-stories:
 * To-Dos zu einem anderen Tag der Woche hinzufügen
 * Veranstaltungen für der heutigen Tag einfügen
 
-![image](https://user-images.githubusercontent.com/43847362/49961353-90053a00-ff23-11e8-8ee5-da498ca8b234.png)
+![image](https://user-images.githubusercontent.com/43847362/49961714-6862a180-ff24-11e8-8f50-aab553d3fceb.png)
 
 Diagram for the user-story:
 
