@@ -23,4 +23,4 @@ Diagram for the user-story:
 
 * To-Dos/Veranstaltungen entfernen
 
-![image](https://user-images.githubusercontent.com/43847362/49910190-cb0b5d00-fe92-11e8-8531-36cd0461b092.png)
+![image](https://user-images.githubusercontent.com/43847362/49962689-f3dd3200-ff26-11e8-96d3-4c5e3951ff3e.png)
