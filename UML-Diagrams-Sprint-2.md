@@ -2,7 +2,7 @@ Diagram for the user-story:
 
  * Alexa sagt aktuelles Datum, wenn skill geöffnet ist
 
-![image](https://user-images.githubusercontent.com/43847362/49945411-e52e5500-fefd-11e8-9dd0-7f0757f0a961.png)
+![image](https://user-images.githubusercontent.com/43847362/49961928-ecb52480-ff24-11e8-9093-0850ea6a9672.png)
 
 Diagram for the user-stories:
 
