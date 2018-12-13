@@ -23,7 +23,9 @@ Compare where we stand with other projects https://sonarcloud.io/organizations/s
 
 * Adding To-Dos to database works
 
-* When testing our skill with the Alexa Developer Console we do not get a Json Input and just get this message "Skill I/O is available only for speech requests to skills you have created." Because of this it is harder to figure out why the code does not work
+* When testing our skill with the Alexa Developer Console we do not get a Json Input and just get this message "Skill I/O is available only for speech requests to skills you have created." Because of this it is harder to figure out why the code does not work -> Found error in Json file, corrected error, but still get same problem with the ADC
 
--> Found error in Json file, corrected error, but still get same problem with the ADC
+* All functions of To-Do work (Adding, hearing and deleting)
+
+* All handlers have test classes -> Do not know how to test our DynamoDBAccess class
 
