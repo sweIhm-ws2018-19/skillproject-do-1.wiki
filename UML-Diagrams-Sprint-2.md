@@ -17,7 +17,7 @@ Diagram for the user-story:
 
 * Liste der aktuellen to-dos abfragen
 
-![image](https://user-images.githubusercontent.com/43847362/49911827-eed1a180-fe98-11e8-90cb-106e39bbc298.png)
+![image](https://user-images.githubusercontent.com/43847362/49961243-40bf0980-ff23-11e8-9814-6860ffcedbde.png)
 
 Diagram for the user-story:
 
