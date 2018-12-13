@@ -10,11 +10,15 @@ Goals:
 Ideas for Goals:
 1. In order to fulfill goal 1, we need a better understanding of the database. Our mistake from the last Sprint was that we underestimated the difficulty of connecting the database to our code. We tried saving too many keys/columns into the database and what we have learned is that the Dynamo Database is not a typical database, but more of a map with **one** key and **one** value. In order to store each To-Do in its correct day of the week, we believe we need a separate table for each day of the week (7) and when the user says the day, then the To-Do would be stored in the correct table. Then when the user wants to hear their To-Dos for a specific day, the whole table for that day would be called and read out.
 
-3.For goal 3, we are initially thinking that we will use a calendar API to connect to our skill. We have to see if we have this capability and the rights, since we had trouble sending a GET request to get the date to be said in the last Sprint. An initial search shows that Google has a calendar API, but we have to see if it is similiar to the Google Maps API where you have to put in credit card information in order to use it. If this is the case, then we will look into other services.
+3. For goal 3, we are initially thinking that we will use a calendar API to connect to our skill. We have to see if we have this capability and the rights, since we had trouble sending a GET request to get the date to be said in the last Sprint. An initial search shows that Google has a calendar API, but we have to see if it is similiar to the Google Maps API where you have to put in credit card information in order to use it. If this is the case, then we will look into other services.
 If the calendar API becomes too difficult or is not possible with our rights, then we will expand the To-Do skill by being able to delete To-Dos and editing them.
 
 **Extras:**
 Compare where we stand with other projects https://sonarcloud.io/organizations/sweihmws2018-19/projects
+
+**User Stories:**
+
+When the user opens up the skill they are greated with today's date. If they have already saved some To-Dos to their list, they can instantly hear them when they give the command. If they need to add more to their list, they can continue to add more To-Dos (one at a time) into different lists as they wish. After they have accomplished something they can start the skill and delete the To-Do from its list.
 
 **Updates along the way:**
 
