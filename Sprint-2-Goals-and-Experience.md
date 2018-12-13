@@ -33,3 +33,4 @@ When the user opens up the skill they are greated with today's date. If they hav
 
 * All handlers have test classes -> Do not know how to test our DynamoDBAccess class
 
+* Google API Console is connected to Alexa Developer Console in the ACCOUNT LINKING bar. Authorization grant type Auth Code Grant was chosen.
