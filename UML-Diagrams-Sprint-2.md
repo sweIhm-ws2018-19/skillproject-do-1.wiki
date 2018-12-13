@@ -17,3 +17,7 @@ Diagram for the user-story:
 * Liste der aktuellen to-dos abfragen
 
 ![image](https://user-images.githubusercontent.com/43847362/49907590-ddcc6480-fe87-11e8-9667-cde48744320d.png)
+
+Diagram for the user-story:
+
+* To-Dos/Veranstaltungen entfernen
