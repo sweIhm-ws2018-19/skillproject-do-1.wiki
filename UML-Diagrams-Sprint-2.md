@@ -29,6 +29,6 @@ Diagram for the Help Intent:
 
 ![image](https://user-images.githubusercontent.com/43847362/49966568-60f5c500-ff31-11e8-9560-13db89133888.png)
 
-Diagram for Google Calenddar API:
+Diagram for Google Calendar API:
 
 ![image](https://user-images.githubusercontent.com/43847362/49966210-69013500-ff30-11e8-9ea0-12d37c20430d.png)
