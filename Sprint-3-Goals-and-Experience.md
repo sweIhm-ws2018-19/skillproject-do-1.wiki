@@ -1,3 +1,13 @@
-Goals:
+**Goals:**
 
-1. The main goal will be to get the Calendar api up and running in order to satisfy the original concept we intended for the skill
+* The main goal will be to have the master branch of our code always functioning so it is ready to be turned in.
+* We will be working on the Calendar API code from Google.
+* Another small goal is to add the ability to edit the To-Dos that exist 
+
+* We also want to improve our measures in sonarqube, especially test coverage. Code smells could also be significantly improved
+
+**Along the way:**
+
+* Google has code for its calendar API. We have put this into our code, but we are still unsure if this works in our code or not. The difficult part though will be connecting it to the Alexa Console.
+
+* With our testing we found out that the code sometimes calls the GetToDoOnWeekDay class even when the utterance does not match this class. For example, we write "Am Mittwoch muss ich joggen gehen", which should call the AddToDo class and Alexa replies with the GetToDo class answer "Du hast am Mittwoch nichts vor". Since Mitja wrote this part of the code, he is looking into it. 
