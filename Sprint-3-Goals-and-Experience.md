@@ -4,7 +4,7 @@
 * We will be working on the Calendar API code from Google.
 * Another small goal is to add the ability to edit the To-Dos that exist 
 
-* We also want to improve our measures in sonarqube, especially test coverage. Code smells could also be significantly improved
+* We also want to improve our measures in sonarqube, especially test coverage. Code smells could also be significantly improved. The top goal here would be to pass the quality gate in sonarcloud
 
 **Along the way:**
 
