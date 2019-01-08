@@ -7,7 +7,7 @@ Diagramm für die User-Story:
 Diagramm für die User-Stories:
 
 * To-Dos zur Liste hinzufügen
-* Store to-dos in database
+* Speichern to-dos in der Datenbank
 * To-Dos zu einem anderen Tag der Woche hinzufügen
 * Veranstaltungen für der heutigen Tag einfügen
 
