@@ -1,4 +1,4 @@
-Diagram für die user-story:
+Diagram für die User-story:
 
 Alexa sagt aktuelles Datum, wenn skill geöffnet ist
 
