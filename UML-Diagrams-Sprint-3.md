@@ -17,7 +17,7 @@ Diagramm für die User-Story:
 
 * To-Dos löshen
 
-![image](https://user-images.githubusercontent.com/43847362/49962689-f3dd3200-ff26-11e8-96d3-4c5e3951ff3e.png)
+![deletetodo](https://user-images.githubusercontent.com/43847362/50863512-f1e48280-13af-11e9-8d73-fb4c55b01319.PNG)
 
 Diagramm für die User-Story:
 
