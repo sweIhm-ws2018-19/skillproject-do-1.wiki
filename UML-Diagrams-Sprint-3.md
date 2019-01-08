@@ -15,9 +15,15 @@ Diagramm für die User-Stories:
 
 Diagramm für die User-Story:
 
-* To-Dos/Veranstaltungen entfernen
+* To-Dos entfernen
 
 ![image](https://user-images.githubusercontent.com/43847362/49962689-f3dd3200-ff26-11e8-96d3-4c5e3951ff3e.png)
+
+Diagramm für die User-Story:
+
+* Alle To-Dos entfernen
+
+![deleteall](https://user-images.githubusercontent.com/43847362/50862839-c9f41f80-13ad-11e9-8e28-e02f5788b80e.PNG)
 
 Diagramm für Help Intent:
 
