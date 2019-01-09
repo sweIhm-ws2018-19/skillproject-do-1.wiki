@@ -1,4 +1,4 @@
-Fachklassendiagramm Ergebnis
+Fachklassendiagramm Ergebnis:
 
 ![classdiagrammresultsen](https://user-images.githubusercontent.com/43847362/50868739-f3b74180-13c1-11e9-9c9b-4b261937a17e.PNG)
 
