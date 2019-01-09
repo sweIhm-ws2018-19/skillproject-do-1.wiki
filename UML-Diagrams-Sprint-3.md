@@ -1,6 +1,6 @@
 Fachklassendiagramm Ergebnis
 
-![classdiagrammresults](https://user-images.githubusercontent.com/43847362/50868616-5e1bb200-13c1-11e9-9c89-17e904b737d3.PNG)
+![classdiagrammresultsen](https://user-images.githubusercontent.com/43847362/50868739-f3b74180-13c1-11e9-9c9b-4b261937a17e.PNG)
 
 Diagramm für die User-Story:
 
