@@ -17,3 +17,5 @@ Update: The authorization page to connect a google calendar account to the code 
 Update: The umlauts seem to have confused the console. In the JSON file we used Umlauts and we suspect that this somehow messed up the front end when compiled.
 
 * Editing To-Dos is still giving us problems, but we added the ability to delete all To-Dos on a certain day
+
+* Test Coverage was increased to 43.4% and Code Smells decreased to 35 (23 of them minor)
