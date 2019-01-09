@@ -25,6 +25,12 @@ Diagramm für die User-Story:
 
 ![deleteall](https://user-images.githubusercontent.com/43847362/50862839-c9f41f80-13ad-11e9-8e28-e02f5788b80e.PNG)
 
+Diagramm für die User-Story:
+
+* To-Dos verschieben
+
+![edit](https://user-images.githubusercontent.com/43847362/50866389-d59a1300-13ba-11e9-9569-6bf793f1148f.PNG)
+
 Diagramm für Help Intent:
 
 ![image](https://user-images.githubusercontent.com/43847362/49966568-60f5c500-ff31-11e8-9560-13db89133888.png)
