@@ -4,6 +4,8 @@ Account Linking Alexa developer Console
 
 ![image](https://user-images.githubusercontent.com/43847362/50965674-b34fe480-14e3-11e9-8479-6789af3877fd.png)
 
+![image](https://user-images.githubusercontent.com/43847362/50965709-d1b5e000-14e3-11e9-8531-42979c4d031d.png)
+
 Google API Console
 
 ![image](https://user-images.githubusercontent.com/43847362/50964583-b5647400-14e0-11e9-8350-55adc326bc2f.png)
