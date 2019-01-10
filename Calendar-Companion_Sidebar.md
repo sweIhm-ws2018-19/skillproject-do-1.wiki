@@ -27,3 +27,5 @@
 [Goals and Experience](https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki/Sprint-3-Goals-and-Experience)
 
 [UML Diagramme](https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki/UML-Diagramme-Sprint-3)
+
+[Screenshots Google Calendar API]https://github.com/sweIhm-ws2018-19/skillproject-do-1/wiki/Screenshots-Google-Calendar-API
