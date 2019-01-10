@@ -2,6 +2,10 @@ Fachklassendiagramm Ergebnis:
 
 ![classdiagrammresultsen](https://user-images.githubusercontent.com/43847362/50868739-f3b74180-13c1-11e9-9c9b-4b261937a17e.PNG)
 
+Klassendiagramm:
+
+![image](https://user-images.githubusercontent.com/43847362/50939711-0a779a00-148f-11e9-9981-b14ebf8b7bd0.png)
+
 Diagramm für die User-Story:
 
 * Alexa sagt aktuelles Datum, wenn der Skill geöffnet ist
